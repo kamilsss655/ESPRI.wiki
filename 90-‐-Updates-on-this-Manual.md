@@ -13,7 +13,7 @@ If you have an idea, [create an Issue with label [Documentation]](https://github
 
 # ToDo
 
-* 
+* _A lot, as this is only the start of the project._
 
 <br>
 
