@@ -1,0 +1,27 @@
+>
+
+_**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
+<img align="right" width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b9f7ed9d-8c13-43f2-a03d-a83c88db6afa">
+
+<br>
+
+# Improvement proposals
+
+If you have an idea, [create an Issue with label [Documentation]](https://github.com/kamilsss655/ESPRI/issues)
+
+<br>
+
+# ToDo
+
+* 
+
+<br>
+
+**************************************************
+
+* New text can be placed here below in draft as _proposal _and for _testing layout_
+
+Empty ...... that means I am DONE !
+
+![Empty   that means I am DONE](https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181)
+
