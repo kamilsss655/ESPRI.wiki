@@ -17,7 +17,7 @@ _Feel free to read along_
 
 The purpose of this Wiki is an _Online manual for the _**ESPRI**__ project. This _online manual_ is located at [github.com/kamilsss655/ESPRI/wiki](https://github.com/kamilsss655/ESPRI/wiki) 
 
-On the right you will see a _table of contents_, with a logical structure and sub-chapters
+On the right you will see a _table of contents_ with a logical structure and sub-chapters
 
 The content _follows ESP-firmware changes_ and is therefore sometimes not completely up to date or complete.
 You can _check the status_ of the Wiki on this page [updates on the Manual](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual)
