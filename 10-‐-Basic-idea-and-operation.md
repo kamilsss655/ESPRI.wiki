@@ -2,7 +2,7 @@
 <br>
 
 # ESPRI
-ESPRI (ESP Radio Interface) project providing extended functionalities to ham radios.# 
+ESPRI (ESP Radio Interface) project providing extended functionalities to ham radios. 
 ![block diagram](https://github.com/kamilsss655/ESPRI/assets/148579604/052acb2e-83a6-4268-8527-4f5b48c3f5c1)
 
 The main goal of this project is to extend functionalities of ham radios with addition of a small PCB board that contains ESP32 microcontroller.
