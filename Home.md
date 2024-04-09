@@ -1,6 +1,5 @@
 [<img align="left" width="175" src="https://github.com/kamilsss655/ESPRI/assets/148579604/83de214a-4714-4007-989e-d879d178eb4d">](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual)
 <br>
-<img align="right" width="255" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c137d928-99ad-4235-99f0-350b7a8ed3ba">
 
 
 # Welcome 
@@ -52,8 +51,7 @@ The Wiki can be translated into other languages using Google translate. Two lang
 
 This is all a hobby. Also maintaining and updating the Wiki.
 
-ESPRIis a hobby project. A fun and voluntary job to create great functionality with the radio in combination with your PC.
-The functionality is created using PC software and radio firmware that controls hardware components of the radio.
+ESPRI is a hobby project. A fun and voluntary job to create great web-based functionality with the (UVK5-)radio in combination an ESP32.
 
 These are the ideas and insights from this development project and they are shared so that not only we but also you can enjoy the possibilities that arise.
 
