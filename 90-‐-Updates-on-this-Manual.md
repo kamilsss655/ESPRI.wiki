@@ -2,17 +2,10 @@
 
 [<img align="right" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/8953f6ab-02af-43ee-af09-0419a5870126">](https://github.com/kamilsss655/ESPRI/wiki)
 
-<br>
 
-<br>
+# Disclaimer
+ This is all a hobby. Also maintaining and updating the Wiki.
 
-<br>
-
-<br>
-
->
-
-_**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
 <img align="right" width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b9f7ed9d-8c13-43f2-a03d-a83c88db6afa">
 
 <br>
