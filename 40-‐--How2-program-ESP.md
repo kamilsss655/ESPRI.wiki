@@ -68,6 +68,13 @@ By default the ESP can be accessed via its `Access Point` functionality. The ESP
 
 ## In Local (wifi) Network
 * First access ESP via the wifi Access Point
-* Go2 settings 
-* Select `Station mode` to _Connect your local network_
+* Go2 settings, WIFI
+* Change `Station mode` to _Connect your local network_ 
+<img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/237a5204-e37b-4dd6-9b37-f65c5038ebab" hspace="40" >
+
+* Change the credential SSID and Password
+* Presse `Submit` and `OK`
+* Press `Reboot device` at Top Right
+
+
 
