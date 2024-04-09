@@ -1,37 +1,63 @@
 <br>
 
-[<img align="left" width="175" src="https://github.com/kamilsss655/ESPRI/assets/148579604/83de214a-4714-4007-989e-d879d178eb4d">](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual)
-
 [<img align="right" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/8953f6ab-02af-43ee-af09-0419a5870126">](https://github.com/kamilsss655/ESPRI/wiki)
 
-<br>
+
+# How2 program the ESP
+
+First download latest ESPRI firmware release [here](https://github.com/kamilsss655/ESPRI/releases)
+
+> [!TIP]
+> You can flash this firmware with **esptool.py** (by command prompt) or with [ESP-launchpad](https://espressif.github.io/esp-launchpad/) (using online web browser)
+
+## ESPTOOL
+To flash with `esptool.py` the command line is
+
+`esptool.py write_flash 0x0 espri.bin`
+
+## ONLINE tool
+Flashing the firmware of the radio is so easy with the Online flash utility at `🗲FLASH WITH A BROWSER🗲`
+
+For programming an ESP we have this very nice utility [`🗲ESP-launchpad🗲`](https://espressif.github.io/esp-launchpad/) (using online web browser)
+
+We do it in three steps
+
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/0e493367-5587-4d42-96cb-bf25c89b6b3b" hspace="40">
 
 <br>
 
-<br>
+* Step 1 - Press `Connect` and select the COM port
+  * When succesfull the detected device is shown and word Connect is changed to Disconnect
+<img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/35f07d5e-49bb-4bd2-aed4-9f62c109b36b" hspace="40" >
 
-<br>
-
-<br>
-
-* Suggest to use https://espressif.github.io/esp-launchpad/
+* Step 2 - Check `console` output that ESP is communicating
+<img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/52c9e32e-298f-49d2-90c9-178d0c499dd5" hspace="40" >
 
 
-<br>
+* Step 3 - Select `DIY` to flash the ESP
+  * `Erase flash` is normally not needed and can be skipped
+  * `Flash address` must be changed from `0x1000` to `0x01000'
+  * `Select File` and select in browser the downloaded firmware file
+  * `Program` is now selectable, so lets press it. 
+  * The screen automatically switches from `DIY` to `Console` and start flashing the ESP
+<img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/f66c2a8f-d364-4f7e-81b2-31615229baed" hspace="40" >
 
-<br>
-
-<br>
-
-<br>
-
-<br>
+* Watch the screen until flashing is ready
+  * `Reset Device` is now selectable, so lets press that
+  * ESPRI will now boot up. You can see that in the console logging
 
 <br>
 
 # How2 connect logging
-Via USB-serial interface you cab view the logging
-Suggest to use `console` functionality
+Via USB-serial interface you can view the logging. Suggest to use `console` functionality as explained above
+
+If you see strange characters, check and change the baudrate under `Settings` to 921600
+
+Settings cannot be changed for a connected device. Please disconnect the device and then change the settings
+
+
+
+<br>
 
 # How2 connect WEB interface
 ## Intial via Access Point
