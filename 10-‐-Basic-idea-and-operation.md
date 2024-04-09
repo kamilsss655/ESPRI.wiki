@@ -2,11 +2,14 @@
 <br>
 [<img align="right" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/8953f6ab-02af-43ee-af09-0419a5870126">](https://github.com/kamilsss655/ESPRI/wiki)
 
-
 <br>
 
 # ESPRI
 ESPRI (ESP Radio Interface) project providing extended functionalities to ham radios. 
+
+<br>
+
+<br>
 
 ## Block diagram
 <img width="700" src="https://github.com/kamilsss655/ESPRI/assets/148579604/052acb2e-83a6-4268-8527-4f5b48c3f5c1" hspace="10" >
