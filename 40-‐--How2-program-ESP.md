@@ -60,7 +60,7 @@ Settings cannot be changed for a connected device. Please disconnect the device 
 <br>
 
 # How2 connect WEB interface
-## Intial via Access Point
+## Initial via Access Point
 By default the ESP can be accessed via its `Access Point` functionality. The ESP creates an own wifi network that can be accessed.
 * Once flashed, _reset device_ and ESP boots
 * Connect to WIFI access point **NOKIA-3K9N4H1** with password **mypassword**
