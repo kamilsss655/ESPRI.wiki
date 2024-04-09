@@ -14,3 +14,30 @@
 <br>
 
 * Suggest to use https://espressif.github.io/esp-launchpad/
+
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+# How2 connect logging
+Via USB-serial interface you cab view the logging
+Suggest to use `console` functionality
+
+# How2 connect WEB interface
+## Intial via `Access Point`
+Bij default the ESP can be accessed via 
+* Once flashed, _reset device_ and ESP boots
+* Connect to WIFI access point **NOKIA-3K9N4H1** with password **mypassword**
+* Go to **192.168.4.1**
+
+##How2 connect in Local Network
+
