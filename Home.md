@@ -21,7 +21,7 @@ On the right you will see a _table of contents_ with a logical structure and sub
 The content _follows ESPRI-firmware changes_ and is therefore the Wiki is sometimes not completely up to date or complete.
 You can _check the status_ of the Wiki on this page [updates on the Manual](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual)
 
-The _ESP-firmware_ can be downloaded at [releases](https://github.com/kamilsss655/ESPRI/releases)
+The _ESPRI-firmware_ can be downloaded at [releases](https://github.com/kamilsss655/ESPRI/releases)
 
 For _more technical information_ go to [README.md](https://github.com/kamilsss655/ESPRI/blob/main/README.md)
 
