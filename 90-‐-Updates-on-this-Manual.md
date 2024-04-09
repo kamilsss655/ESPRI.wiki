@@ -35,5 +35,4 @@ If you have an idea, [create an Issue with label [Documentation]](https://github
 
 Empty ...... that means I am DONE !
 
-![Empty   that means I am DONE](https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181)
-
+<img align="right" width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181">
