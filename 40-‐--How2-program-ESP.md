@@ -34,10 +34,13 @@ Suggest to use `console` functionality
 
 # How2 connect WEB interface
 ## Intial via `Access Point`
-Bij default the ESP can be accessed via 
+By default the ESP can be accessed via AccessPoint functionality. The ESP creates an own wifi network that can be accessed.
 * Once flashed, _reset device_ and ESP boots
 * Connect to WIFI access point **NOKIA-3K9N4H1** with password **mypassword**
 * Go to **192.168.4.1**
 
-##How2 connect in Local Network
+## In Local (wifi) Network
+* First access ESP via the wifi Access Point
+* Go2 settings 
+* Select `Connect your local network`
 
