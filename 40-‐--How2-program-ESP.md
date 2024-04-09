@@ -27,7 +27,7 @@ We do it in three steps
 <br>
 
 * Step 1 - Press `Connect` and select the COM port
-  * When succesfull the _detected ESP-device is shown_ and word _Connect_ is changed to _Disconnect_
+  * When succesfull the _detected ESP-device_ is shown and word _Connect_ is changed to _Disconnect_
 <img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/35f07d5e-49bb-4bd2-aed4-9f62c109b36b" hspace="40" >
 
 * Step 2 - Check `console` output that ESP is communicating
