@@ -6,7 +6,7 @@
 # Disclaimer
  This is all a hobby. Also maintaining and updating the Wiki.
 
-<img align="right" width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b9f7ed9d-8c13-43f2-a03d-a83c88db6afa">
+<img align="right" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b9f7ed9d-8c13-43f2-a03d-a83c88db6afa">
 
 <br>
 
@@ -30,4 +30,4 @@ If you have an idea, [create an Issue with label [Documentation]](https://github
 
 Empty ...... that means I am DONE !
 
-<img align="left" width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181">
+<img align="left" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181">
