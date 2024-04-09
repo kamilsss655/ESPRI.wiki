@@ -33,6 +33,8 @@ If you have an idea, [create an Issue with label [Documentation]](https://github
 
 * New text can be placed here below in draft as _proposal _and for _testing layout_
 
+<br>
+
 Empty ...... that means I am DONE !
 
-<img align="right" width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181">
+<img align="left" width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181">
