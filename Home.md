@@ -17,16 +17,16 @@ _Feel free to read along_
 
 The purpose of this Wiki is an _Online manual_ for the project. This online manual is located at [github.com/kamilsss655/ESPRI/wiki](https://github.com/kamilsss655/ESPRI/wiki) 
 
-On the right you will see a _table of contents_ with a logical structure and sub-chapters
+* On the right you will see a _table of contents_ with a logical structure and sub-chapters
 
-The content _follows ESPRI-firmware changes_ and is therefore the Wiki is sometimes not completely up to date or complete.
+* The content _follows ESPRI-firmware changes_ and is therefore the Wiki is sometimes not completely up to date or complete.
 You can _check the status_ of the Wiki on this page [updates on the Manual](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual)
 
-The _ESPRI-firmware_ can be downloaded at [releases](https://github.com/kamilsss655/ESPRI/releases)
+* The _ESPRI-firmware_ can be downloaded at [releases](https://github.com/kamilsss655/ESPRI/releases)
 
-For _more technical information_ go to [README.md](https://github.com/kamilsss655/ESPRI/blob/main/README.md)
+* For _more technical information_ go to [README.md](https://github.com/kamilsss655/ESPRI/blob/main/README.md)
 
-If you have an _idea or improvement-proposal_ . . [here are instructions](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual#improvement-proposals)
+* If you have an idea or _improvement-proposal_ . . [here are instructions](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual#improvement-proposals)
 
 <br>
 
