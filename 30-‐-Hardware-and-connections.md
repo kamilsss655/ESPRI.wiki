@@ -92,7 +92,7 @@ A closer look at the ESPRI-pcb schematic and the Settings
 # Solder guide
 This is a handy tool to solder the 2.5 and 3.55 mm plugs on the ESPRI board
 
-Design is from the AIOC-project and that why the ESPRI PCB has the same PCB dimension
+Design is from the AIOC-project and that is why the ESPRI PCB has the same PCB dimension
 
 <img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c945666c-67d9-4640-929c-0bd789ee41ab" hspace="40">
 
