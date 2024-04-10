@@ -8,7 +8,7 @@
 First download latest ESPRI firmware release [here](https://github.com/kamilsss655/ESPRI/releases)
 
 > [!TIP]
-> You can flash the firmware by **Command prompt** (with ESPTOOL) or with **ONLINE web browser** (using [ESP-launchpad](https://github.com/kamilsss655/ESPRI/wiki/40-%E2%80%90--How2-program-ESP#online-tool) )
+> You can flash the firmware by **Command prompt** (with [ESPTOOL](https://github.com/kamilsss655/ESPRI/wiki/40-%E2%80%90--How2-program-ESP#esptool)) or with **ONLINE web browser** (using [ESP-launchpad](https://github.com/kamilsss655/ESPRI/wiki/40-%E2%80%90--How2-program-ESP#online-tool) )
 
 ## ESPTOOL
 To flash with `esptool.py` download latest version of  [Python here](https://www.python.org/downloads/) and install on your PC.
