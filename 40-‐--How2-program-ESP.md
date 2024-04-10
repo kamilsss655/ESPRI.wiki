@@ -11,6 +11,9 @@ First download latest ESPRI firmware release [here](https://github.com/kamilsss6
 > You can flash this firmware with **esptool.py** (by command prompt) or with [ESP-launchpad](https://espressif.github.io/esp-launchpad/) (using online web browser)
 
 ## ESPTOOL
+
+The latest version can be downloaded [here on Github](https://github.com/espressif/esptool/releases)
+Documentation can be found [here on the website of Espressif](https://docs.espressif.com/projects/esptool/en/latest/esp32/)
 To flash with `esptool.py` the command line is
 
 `esptool.py write_flash 0x0 espri.bin`
