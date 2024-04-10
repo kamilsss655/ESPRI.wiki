@@ -20,7 +20,7 @@
 
 * What is an ESP
 
-* PCB
+
 
 * Connections to radio
 
@@ -87,7 +87,23 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
 [schematic_wemos_lolin32_lite_v1.0.1.pdf](https://github.com/kamilsss655/ESPRI/files/14932971/schematic_wemos_lolin32_lite_v1.0.1.pdf)
 
 
-# PCB
+# ESPRI - PCB
+## Schematic
+
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/841db531-a60f-44af-a305-0a0a8b4a7cca" hspace="40">
+
+
+## Board layout
+
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b095f8d2-0daf-4a09-a07c-44160fff6793" hspace="40">
+<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
+
+<br>
+
+Reference https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Programming-Cable for Kenwood pinout.
+
+
+
 
 # Connections to radio
 
