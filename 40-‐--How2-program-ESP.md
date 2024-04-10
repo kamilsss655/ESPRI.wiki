@@ -15,7 +15,7 @@ To flash with `esptool.py` download latest version of  [Python here](https://www
 
 The command line is `esptool.py write_flash 0x0 espri.bin`
 
-Now it is also possible to use **ESPTOOL.exe**
+Now it is also possible to use an **ESPTOOL.exe** (_without installing Python_)
 * The latest version can be downloaded [here on Github](https://github.com/espressif/esptool/releases)
 * Documentation can be found [here on the website of Espressif](https://docs.espressif.com/projects/esptool/en/latest/esp32/)
 
