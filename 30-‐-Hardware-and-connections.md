@@ -104,3 +104,6 @@ Design is from the AIOC-project and that why the ESPRI PCB has the same PCB dime
 
 * Go2 https://jlc3dp.com/3d-printing-quote and select the file k1-aioc-solder-guide.stl
 
+> [!TIP]
+> Before paying look at `Shipping Method` for the desired method: _Global Standard Direct Line_ is the cheapest
+
