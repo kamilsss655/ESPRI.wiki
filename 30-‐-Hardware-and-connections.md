@@ -85,3 +85,18 @@ A closer look at the ESPRI-pcb schematic and the Settings
 <br>
 
 # How2 order PCB
+
+<br>
+
+# Solder guide
+This is an handy tool to solder the 2.5 and 3.55 mm plugs
+
+Design is from the AIOC-project and that why the ESPRI PCB has the same dimension
+
+<img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c945666c-67d9-4640-929c-0bd789ee41ab" hspace="40">
+
+<br>
+
+## Print it yourself or order online
+Download the 3D-print-file [here](https://github.com/skuep/AIOC/blob/master/3d/k1-aioc-solder-guide.stl)
+Go2 https://jlc3dp.com/3d-printing-quote and select the file.stl
