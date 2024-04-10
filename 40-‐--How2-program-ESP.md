@@ -11,12 +11,15 @@ First download latest ESPRI firmware release [here](https://github.com/kamilsss6
 > You can flash this firmware with **esptool.py** (by command prompt) or with [ESP-launchpad](https://espressif.github.io/esp-launchpad/) (using online web browser)
 
 ## ESPTOOL
+To flash with `esptool.py` download latest version of  [Python here](https://www.python.org/downloads/) and install on your PC.
 
-The latest version can be downloaded [here on Github](https://github.com/espressif/esptool/releases)
-Documentation can be found [here on the website of Espressif](https://docs.espressif.com/projects/esptool/en/latest/esp32/)
-To flash with `esptool.py` the command line is
+The command line is `esptool.py write_flash 0x0 espri.bin`
 
-`esptool.py write_flash 0x0 espri.bin`
+Now it is also possible to use **ESPTOOL.exe**
+* The latest version can be downloaded [here on Github](https://github.com/espressif/esptool/releases)
+* Documentation can be found [here on the website of Espressif](https://docs.espressif.com/projects/esptool/en/latest/esp32/)
+
+I prefer you to use the online tool explained here below
 
 ## ONLINE tool
 Flashing the firmware of the radio is so easy with the Online flash utility at `🗲FLASH WITH A BROWSER🗲`
@@ -35,7 +38,6 @@ We do it in three steps
 
 * Step 2 - Check `console` output that ESP is communicating
 <img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/52c9e32e-298f-49d2-90c9-178d0c499dd5" hspace="40" >
-
 
 * Step 3 - Select `DIY` to flash the ESP
   * `Erase flash` is normally not needed and can be skipped
@@ -58,7 +60,12 @@ If you see strange characters, check and change the baudrate under `Settings` to
 
 Settings cannot be changed for a connected device. Please disconnect the device and then change the settings
 
+## Check firmware Version
+To check if correct (new) firmware version is booting, analyse the logging at Console for this line
 
+<img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/a8cb114e-b1c5-4d27-a894-6b1da8f61dea" hspace="40" >
+
+<br>
 
 <br>
 
