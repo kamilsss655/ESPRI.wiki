@@ -100,6 +100,8 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
 
 # Connections to radio
 
+Here some schematic also ....
+
 <br>
 
 Reference https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Programming-Cable for Kenwood pinout.
