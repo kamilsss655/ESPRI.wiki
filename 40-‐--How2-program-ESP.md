@@ -36,7 +36,7 @@ We do it in three steps
 
 * Step 3 - Select `DIY` to flash the ESP
   * `Erase flash` is normally not needed and can be skipped
-  * `Flash address` must be changed from `0x1000` to `0x01000'
+  * `Flash address` must be zerod; changed from `0x1000` to `0x0000`
   * `Select File` and select in browser the downloaded firmware file
   * `Program` is now selectable, so lets press it. 
   * The screen automatically switches from `DIY` to `Console` and start flashing the ESP
@@ -49,7 +49,7 @@ We do it in three steps
 <br>
 
 # How2 connect logging
-Via USB-serial interface you can view the logging. Suggest to use `console` functionality as explained above
+Via USB-serial interface you can view the logging. Suggest to use `Console` functionality as explained above
 
 If you see strange characters, check and change the baudrate under `Settings` to 921600
 
