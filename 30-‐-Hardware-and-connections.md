@@ -75,6 +75,8 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b095f8d2-0daf-4a09-a07c-44160fff6793" hspace="40">
 <img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
 
+<br>
+
 # Connections to radio
 
 Here some schematic also ....
@@ -82,5 +84,7 @@ Here some schematic also ....
 <br>
 
 Reference https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Programming-Cable for Kenwood pinout.
+
+<br>
 
 # How2 order PCB
