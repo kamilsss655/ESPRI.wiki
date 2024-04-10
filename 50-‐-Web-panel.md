@@ -10,7 +10,7 @@
 
 <br>
 
-> [!INFO] 
+> [!NOTE] 
 > Here all the FUNCIONALITY will be explained
 
 
