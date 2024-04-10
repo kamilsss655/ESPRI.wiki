@@ -57,7 +57,7 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
   * 5μA deep sleep current
   * Wake up from GPIO interrupt, timer, ADC measurements, capacitive touch sensor interrupt
 * **Battery management**
-  * Connector for 3.7v battery (like 18650).
+  * Connector type: PH-2 2.0mm, for 3.7v battery (like 18650)
 
 **Full schematic**
 [schematic_wemos_lolin32_lite_v1.0.1.pdf](https://github.com/kamilsss655/ESPRI/files/14932971/schematic_wemos_lolin32_lite_v1.0.1.pdf)
@@ -82,6 +82,14 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
 Here some schematic also ....
 
 <br>
+
+<img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c2849e3b-e568-4cfd-9500-3a03b7b109fc" hspace="40">
+
+Additional Info Connections Handset
+* PTT-Button = Switch between GND and PTT (S to W)
+* Speaker = (T, S=GND), 8Ω on my Baofang-device
+* Micro = (V, W)
+* Power = (U=VDD, S=GND)
 
 Reference https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Programming-Cable for Kenwood pinout.
 
