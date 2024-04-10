@@ -62,6 +62,7 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
 **Full schematic**
 [schematic_wemos_lolin32_lite_v1.0.1.pdf](https://github.com/kamilsss655/ESPRI/files/14932971/schematic_wemos_lolin32_lite_v1.0.1.pdf)
 
+<br>
 
 # ESPRI - PCB
 ## Schematic
