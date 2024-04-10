@@ -16,4 +16,10 @@
 > [!NOTE] 
 > Here all the FUNCIONALITY will be explained
 
+<br>
+
+<br>
+
+* Every release has some Release Notes. See ESPRI firmware release [here](https://github.com/kamilsss655/ESPRI/releases)
+
 
