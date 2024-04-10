@@ -15,7 +15,9 @@ _Feel free to read along_
 
 <br>
 
-The purpose of this Wiki is an _Online manual_ for the project. 
+ESP Radio Interface extends functionalities of HAM radios with addition of a small PCB board that contains ESP32 micro-controller
+
+The purpose of this Wiki is an _Online manual_ for the project 
 
 * On the right you will see a _table of contents_ with a logical structure and sub-chapters
 
