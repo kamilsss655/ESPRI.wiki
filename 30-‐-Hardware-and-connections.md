@@ -77,20 +77,10 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
 <br>
 
 # Connections to radio
+A closer look at the ESPRI-pcb schematic and the Settings
 
-Here some schematic also ....
-
-<br>
-
-<img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c2849e3b-e568-4cfd-9500-3a03b7b109fc" hspace="40">
-
-Additional Info Connections Handset
-* PTT-Button = Switch between GND and PTT (S to W)
-* Speaker = (T, S=GND), 8Ω on my Baofang-device
-* Micro = (V, W)
-* Power = (U=VDD, S=GND)
-
-Reference https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Programming-Cable for Kenwood pinout.
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/febb0505-8f5d-4862-aecf-0407bc8f45a1" hspace="40">
+<img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/e888805b-fe9b-45df-8e4c-0435333004af" hspace="40">
 
 <br>
 
