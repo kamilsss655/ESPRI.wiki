@@ -88,6 +88,34 @@ A closer look at the ESPRI-pcb schematic and the Settings
 <br>
 
 # How2 order PCB
+Here is the PCB gerber file
+[gerbers.zip](https://github.com/kamilsss655/ESPRI/files/14937206/gerbers.zip)
+
+Here are economy BOM and PCM files
+* [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
+* [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv)
+
+> [!TIP]
+> * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7` and the `J1` ext power pin header socket. If you do that the cost of 5 assembled boards is about $16
+> * Of course you need to then manually solder the tantalum capacitors. I recommend "C 16V 100uF 107" has `107C` printed on top.
+> * Check orientation when soldering
+
+* Go to JLCPCB.com and upload the GERBERS.zip package 
+* Select PCB Thickness 1.2mm (that is what I recommend with the TRS connectors I used)
+* You may want to select LeadFree HASL
+* Select Silkscreen/Soldermask color to your liking
+* Check "PCB Assembly"
+* PCBA Type "Economic"
+* Assembly Side "Top Side"
+* Tooling Holes "Added by Customer"
+* Press Confirm
+* Click "Add BOM File" and upload BOM.csv
+* Click "Add CPL File" and upload CPL.csv
+* Press Next
+* Look Through components, see if something is missing or problematic and press Next
+* Check everything looks roughly good (rotations are already baked-in and should be correct). Save to Cart
+* This gives you 5 (or more) SMD assembled ESPRI-boards. The only thing left to do is soldering on the TRS connectors (see next chapters below)
+* The total bill is less than 20$ US for 5 pieces plus tax and shipping from China.
 
 <br>
 
@@ -97,6 +125,11 @@ This is a handy tool to solder the 2.5 and 3.55 mm plugs on the ESPRI board
 Design is from the AIOC-project and that is why the ESPRI PCB has the same PCB dimension
 
 <img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c945666c-67d9-4640-929c-0bd789ee41ab" hspace="40">
+
+<br>
+
+# How to solder the connectors
+See the [How2 assemble at AIOC](https://github.com/skuep/AIOC#how-to-assemble) for solderings tip of the connectors
 
 <br>
 
