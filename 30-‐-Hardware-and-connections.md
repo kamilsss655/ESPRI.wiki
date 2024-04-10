@@ -100,7 +100,7 @@ Here are economy BOM and PCM files
 > * Of course you need to then manually solder the tantalum capacitors. I recommend "C 16V 100uF 107" has `107C` printed on top.
 > * Check orientation when soldering
 
-* Go to JLCPCB.com and upload the GERBERS.zip package 
+* Go to [jlcpcb.com](https://cart.jlcpcb.com/quote) and upload the GERBERS.zip package 
 * Select PCB Thickness 1.2mm (that is what I recommend with the TRS connectors I used)
 * You may want to select LeadFree HASL
 * Select Silkscreen/Soldermask color to your liking
