@@ -35,48 +35,57 @@ The ESP32 is a Dual-Core Wi-Fi Dual-Mode Bluetooth SoC (System-On-a-Chip). An So
 
 This **E**spressif **S**ystems **P**rocessor  (ESP32) has Dual-Core Wi-Fi Dual-Mode Bluetooth SoC (System-on-Chip) is a single 2.4GHz Wi-Fi® and Bluetooth® combo chip designed for mobile, wearable electronics, and Internet-of-Things (IoT) applications.
 
-<img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/2dc3a6eb-9a2e-4973-9a0e-787acdbd5855" hspace="40">
+
 
 Full information about the ESP in [this document](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
 
-**FEATURES**
-* Processors
-  * Xtensa single/dual-core 32-bit LX6 microprocessor, 160MHz to 240MHz, 600 DMIPS
-  * Ultralow power co-processor
-  * 448kB ROM
-  * 520kB SRAM
-* Wireless connectivity
-  * Wi-Fi: 802.11 b/g/n/e/i
-  * BLUETOOTH®: v4.2 BR/EDR and BLE
-* Security
-  * IEEE 802.11 standard security WFA, WPA/WPA2, and WAPI
+For ESPRI-project this development version "ESP32 WeMos LOLIN32 Lite" is selected.
+
+<img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/1cd8be7b-c38c-4a29-8f6a-8c5d40afdfcc" hspace="40">
+
+* Processors:
+  * CPU: Xtensa dual-core (or single-core) 32-bit LX6 microprocessor, operating at 160 or 240 MHz and performing at up to 600 [DMIPS](https://en.wikipedia.org/wiki/Dhrystone)
+  * Ultra low power (ULP) co-processor
+* Memory: 520 KiB SRAM
+<img align="right" width="400" src="https://github.com/kamilsss655/ESPRI/assets/148579604/2dc3a6eb-9a2e-4973-9a0e-787acdbd5855">
+
+* Wireless connectivity:
+  * Wi-Fi: [802.11](https://en.wikipedia.org/wiki/IEEE_802.11) b/g/n
+  * Bluetooth: v4.2 BR/EDR and BLE (shares the radio with Wi-Fi)
+* Peripheral interfaces:
+  * 12-bit [SAR ADC](https://en.wikipedia.org/wiki/Successive_approximation_ADC) up to 18 channels
+  * 2 × 8-bit [DACs](https://en.wikipedia.org/wiki/Digital-to-analog_converter)
+  * 10 × touch sensors ([capacitive sensing](https://en.wikipedia.org/wiki/Capacitive_sensing) GPIOs)
+  * 4 × [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus)
+  * 2 × [I²S](https://en.wikipedia.org/wiki/I%C2%B2S) interfaces
+  * 2 × [I²C](https://en.wikipedia.org/wiki/I%C2%B2C) interfaces
+  * 3 × [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter)
+  * [SD](https://en.wikipedia.org/wiki/Secure_Digital)/[SDIO](https://en.wikipedia.org/wiki/Secure_Digital#SDIO_cards)/[CE-ATA](https://en.wikipedia.org/wiki/CE-ATA)/[MMC](https://en.wikipedia.org/wiki/MultiMediaCard)/[eMMC](https://en.wikipedia.org/wiki/MultiMediaCard#eMMC) host controller
+  * SDIO/SPI slave controller
+  * [Ethernet](https://en.wikipedia.org/wiki/Ethernet) MAC interface with dedicated DMA and [IEEE 1588 Precision Time Protocol](https://en.wikipedia.org/wiki/Precision_Time_Protocol) support
+  * [CAN bus](https://en.wikipedia.org/wiki/CAN_bus) 2.0
+  * Infrared remote controller (TX/RX, up to 8 channels)
+  * Motor [PWM](https://en.wikipedia.org/wiki/Pulse-width_modulation)
+  * LED [PWM](https://en.wikipedia.org/wiki/Pulse-width_modulation) (up to 16 channels)
+  * [Hall effect sensor](https://en.wikipedia.org/wiki/Hall_effect_sensor)
+  * Ultra low power analog pre-amplifier
+* Security:
+  * IEEE 802.11 standard security features all supported, including WFA, WPA/WPA2 and [WAPI]
   * Secure boot
   * Flash encryption
   * 1024-bit OTP, up to 768-bit for customers
-  * Cryptographic hardware acceleration: AES, SHA-2, RSA, elliptic curve cryptography (ECC), random number generator (RNG)
-* Power management
-  * Internal low-dropout regulator
+  * Cryptographic hardware acceleration: [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard), [SHA-2](https://en.wikipedia.org/wiki/SHA-2), [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)), [elliptic curve cryptography](https://en.wikipedia.org/wiki/Elliptic_curve_cryptography) (ECC), [random number generator](https://en.wikipedia.org/wiki/Random_number_generator) (RNG)
+* Power management:
+  * Internal [low-dropout regulator](https://en.wikipedia.org/wiki/Low-dropout_regulator)
   * Individual power domain for RTC
-  * 5µA deep sleep current
+  * 5μA deep sleep current
   * Wake up from GPIO interrupt, timer, ADC measurements, capacitive touch sensor interrupt
-* Peripheral Interfaces
-  * 12-bit SAR ADC up to 18 channels
-  * 2× 8-bit DACs
-  * 10× touch sensors (capacitive sensing GPIOs)
-  * Temperature sensor
-  * 4× SPI
-  * 2× I2S interfaces
-  * 2× I2C interfaces
-  * 3× UART
-  * Host controller (SD/SDIO/CE-ATA/MMC/eMMC)
-  * Slave controller (SDIO/SPI)
-  * Ethernet MAC interface with dedicated DMA and IEEE 1588 support
-  * CAN (Controller Area Network) 2.0
-  * Infrared remote controller (TX/RX, up to 8 channels)
-  * Motor PWM
-  * LED PWM up to 16 channels
-  * Hall effect sensor
-  * Ultralow power analog pre-amplifier
+* **Battery management**
+  * Connector for 3.7v battery (like 18650).
+
+**Full schematic**
+[schematic_wemos_lolin32_lite_v1.0.1.pdf](https://github.com/kamilsss655/ESPRI/files/14932971/schematic_wemos_lolin32_lite_v1.0.1.pdf)
+
 
 # PCB
 
