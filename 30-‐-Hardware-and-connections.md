@@ -68,6 +68,8 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In pi
 
 <img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fbd6a90c-3e06-44b3-ae95-91fa2fb17dbb" hspace="40">
 
+* Schematic in high resolution [ESPRI-schematic.pdf](https://github.com/kamilsss655/ESPRI/files/14936782/ESPRI-schematic.pdf)
+
 ## Board layout
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b095f8d2-0daf-4a09-a07c-44160fff6793" hspace="40">
