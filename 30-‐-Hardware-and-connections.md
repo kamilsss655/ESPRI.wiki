@@ -3,9 +3,10 @@
 [<img align="right" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/8953f6ab-02af-43ee-af09-0419a5870126">](https://github.com/kamilsss655/ESPRI/wiki)
 
 # What is an ESP
-[<img align="right" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/913db29f-6d8b-4cb9-a562-acf455044af4">](https://github.com/kamilsss655/ESPRI/wiki)
 
 The ESP32 is a Dual-Core Wi-Fi Dual-Mode Bluetooth SoC (System-On-a-Chip). An SoC is an integrated circuit (IC) that combines all the components of a computer or electronic system into the package of a single chip. It can contain digital, analog, hybrid and RF functions on a single substrate.
+
+[<img align="right" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/913db29f-6d8b-4cb9-a562-acf455044af4">](https://github.com/kamilsss655/ESPRI/wiki)
 
 This **E**spressif **S**ystems **P**rocessor  (ESP32) has Dual-Core Wi-Fi Dual-Mode Bluetooth SoC (System-on-Chip) is a single 2.4GHz Wi-Fi® and Bluetooth® combo chip designed for mobile, wearable electronics, and Internet-of-Things (IoT) applications.
 
