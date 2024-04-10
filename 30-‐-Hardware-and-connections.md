@@ -92,8 +92,8 @@ Here is the PCB gerber file
 [gerbers.zip](https://github.com/kamilsss655/ESPRI/files/14937206/gerbers.zip)
 
 Here are economy BOM and PCM files
-* [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
-* [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv)
+* BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
+* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv)
 
 > [!TIP]
 > * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7` and the `J1` ext power pin header socket. If you do that the cost of 5 assembled boards is about $16
@@ -116,6 +116,9 @@ Here are economy BOM and PCM files
 * Check everything looks roughly good (rotations are already baked-in and should be correct). Save to Cart
 * This gives you 5 (or more) SMD assembled ESPRI-boards. The only thing left to do is soldering on the TRS connectors (see next chapters below)
 * The total bill is less than 20$ US for 5 pieces plus tax and shipping from China.
+
+> [!TIP]
+> Before paying look at `Shipping Method` for the desired method: _Global Standard Direct Line_ is the cheapest
 
 <br>
 
