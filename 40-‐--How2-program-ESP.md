@@ -26,7 +26,7 @@ Flashing the firmware of the radio is so easy with the Online flash utility at `
 
 For programming an ESP we have this very nice utility [`🗲ESP-launchpad🗲`](https://espressif.github.io/esp-launchpad/) (using online web browser)
 
-We do it in three steps
+* We do it in three steps
 
 <img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/0e493367-5587-4d42-96cb-bf25c89b6b3b" hspace="40">
 
