@@ -98,6 +98,9 @@ Design is from the AIOC-project and that why the ESPRI PCB has the same dimensio
 <br>
 
 ## Print it yourself or order online
-Download the 3D-print-file [here](https://github.com/skuep/AIOC/blob/master/3d/k1-aioc-solder-guide.stl)
+* Download the 3D-print-file `k1-aioc-solder-guide.stl` [here](https://github.com/skuep/AIOC/blob/master/3d/k1-aioc-solder-guide.stl)
 
-Go2 https://jlc3dp.com/3d-printing-quote and select the file.stl
+* At top right you see the button <img width="200" src="https://github.com/kamilsss655/ESPRI/assets/148579604/75a39226-1768-4e2c-8d54-036bdc81f454" hspace="40">
+
+* Go2 https://jlc3dp.com/3d-printing-quote and select the file k1-aioc-solder-guide.stl
+
