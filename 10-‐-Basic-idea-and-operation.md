@@ -22,6 +22,8 @@ The main goal of this project is to extend functionalities of HAM radios with ad
 # Block diagram
 <img width="700" src="https://github.com/kamilsss655/ESPRI/assets/148579604/052acb2e-83a6-4268-8527-4f5b48c3f5c1" hspace="10" >
 
+<br>
+
 As such following features would be enabled:
 
 * time domain scrambling (based on the [HEKTOR 128](http://jtxp.org/tech/hektor_en.htm) project)
