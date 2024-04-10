@@ -7,7 +7,7 @@
 * Not Yet 
 
 * Just ENJOY the hobby. Even at diner ;-)
-<img width="400" src="https://github.com/kamilsss655/ESPRI/assets/148579604/175083a2-e827-4ae0-ae13-39a7dd0007a2" hspace="40" >
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/175083a2-e827-4ae0-ae13-39a7dd0007a2" hspace="40" >
 
 
 
