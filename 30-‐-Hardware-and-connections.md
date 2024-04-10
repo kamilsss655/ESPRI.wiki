@@ -39,9 +39,9 @@ This **E**spressif **S**ystems **P**rocessor  (ESP32) has Dual-Core Wi-Fi Dual-M
 
 Full information about the ESP in [this document](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
 
-For ESPRI-project this development version "ESP32 WeMos LOLIN32 Lite" is selected.
+For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". In picture below the ESP is marked
 
-<img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/1cd8be7b-c38c-4a29-8f6a-8c5d40afdfcc" hspace="40">
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/41de0aa0-805a-4b56-b1ad-1e3a2819c3f0" hspace="40">
 
 * Processors:
   * CPU: Xtensa dual-core (or single-core) 32-bit LX6 microprocessor, operating at 160 or 240 MHz and performing at up to 600 [DMIPS](https://en.wikipedia.org/wiki/Dhrystone)
