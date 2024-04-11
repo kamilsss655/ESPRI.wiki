@@ -7,7 +7,7 @@
 
 <br>
 
-# The project is in the 1st development phase
+# The project is in 1st development phase
 * Every release has some Release Notes. See ESPRI firmware release [here](https://github.com/kamilsss655/ESPRI/releases)
 * ESPRI Framework as a basis for development now at version 5.x
 
