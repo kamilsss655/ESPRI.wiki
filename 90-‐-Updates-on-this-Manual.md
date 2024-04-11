@@ -12,7 +12,7 @@
 
 # Improvement proposals
 
-If you have an idea, [create an Issue with label [Documentation]](https://github.com/kamilsss655/ESPRI/issues/new)
+If you have an idea for this Wiki, [create an Issue with label [Documentation]](https://github.com/kamilsss655/ESPRI/issues/new)
 
 <br>
 
