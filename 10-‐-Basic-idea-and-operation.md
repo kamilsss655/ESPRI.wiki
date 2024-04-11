@@ -11,9 +11,7 @@
 <br>
 
 # E S P R I 
-**ESP** **R**adio **I**nterface project providing extended functionalities to ham radios
-
-The main goal of this project is to extend functionalities of HAM radios with addition of a small PCB board that contains ESP32 microcontroller.
+**ESP** **R**adio **I**nterface project providing Extended Functionalities to HAM radios with addition of a small PCB board that contains ESP32 microcontroller.
 
 <br>
 
