@@ -34,9 +34,9 @@ The software `Menu` now consists of
 > 	* Explaining goal of this project
 > 
 > * Beacon
-> 	* Setup: off / morse code / afsk
->         * Morse: Text, Delay, Baud(Speed), Tone
->         * AFSK : Text, Delay, Baud, Zero Tone frequency, One Tone frequency
+> 	* Setup: Off / Morse code / Afsk
+>       * Morse: Text, Delay, Baud(Speed), Tone
+>       * AFSK : Text, Delay, Baud, Zero Tone frequency, One Tone frequency
 > * Settings
 > 	* Wifi
 > 		* Wifi mode: Off / Access point / Station mode
