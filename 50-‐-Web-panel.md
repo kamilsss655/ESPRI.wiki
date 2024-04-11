@@ -34,23 +34,23 @@ The software `Menu` now consists of
 > 	* Explaining goal of this project
 > 
 > * Beacon
-	* Setup: off / morse code / afsk
-        * Morse: Text, Delay, Baud(Speed), Tone
-        * AFSK : Text, Delay, Baud, Zero Tone frequency, One Tone frequency
-* Settings
-	* Wifi
-		* Wifi mode: Off / Access point / Station mode
-		* SSID
-		* Password
-		* Wifi channel
-	* GPIO
-		* Status Led (default 22)
-		* Audio IN (default 35)
-		* Audio OUT (default 18)
-		* PTT pin (default 13)
-	* Advange
-		* Factory Reset
-* About
-	* Some ideas about the possibilities this platform can offer
+> 	* Setup: off / morse code / afsk
+>         * Morse: Text, Delay, Baud(Speed), Tone
+>         * AFSK : Text, Delay, Baud, Zero Tone frequency, One Tone frequency
+> * Settings
+> 	* Wifi
+> 		* Wifi mode: Off / Access point / Station mode
+> 		* SSID
+> 		* Password
+> 		* Wifi channel
+> 	* GPIO
+> 		* Status Led (default 22)
+> 		* Audio IN (default 35)
+> 		* Audio OUT (default 18)
+> 		* PTT pin (default 13)
+> 	* Advange
+> 		* Factory Reset
+> * About
+> 	* Some ideas about the possibilities this platform can offer
 
 
