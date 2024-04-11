@@ -22,8 +22,6 @@
 
 # The project is in the 1st development phase
 
-## Hardware 
-A Verie 1.0 PCB is designed for the ESP32
 
 ## Software 
 ESPRI Framework as a basis for development now at version 5.x
