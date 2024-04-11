@@ -12,9 +12,10 @@
 
 # Improvement proposals
 
-If you have an idea for this Wiki, [create an Issue with label **[Documentation]**](https://github.com/kamilsss655/ESPRI/issues/new)
+If you have an 
 
-Bug report of Feature requesr, etc .. [create an Issue](https://github.com/kamilsss655/ESPRI/issues/new/choose)
+* idea for this Wiki, [create an Issue with label **[Documentation]**](https://github.com/kamilsss655/ESPRI/issues/new)
+* Bug report or Feature requesr, etc .. [create an Issue](https://github.com/kamilsss655/ESPRI/issues/new/choose)
 
 <br>
 
