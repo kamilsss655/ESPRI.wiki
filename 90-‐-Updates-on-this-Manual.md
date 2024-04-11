@@ -23,7 +23,7 @@ If you have an
 
 * _A lot, as this is only the start of the project._
 * But first ....
-* _Wait for the proto boards to arrive_
+* _Wait for the ESPRI proto boards to arrive_
 
 <br>
 
