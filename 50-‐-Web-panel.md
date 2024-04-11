@@ -23,7 +23,7 @@
 # The project is in the 1st development phase
 * ESPRI Framework as a basis for development now at version 5.x
 
-<img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/ad5f7484-09cd-484a-802e-e53ad876754c" hspace="40">
+<img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/ad5f7484-09cd-484a-802e-e53ad876754c" hspace="30">
 
 # Menu
 The software `Menu` now consists of
