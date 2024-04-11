@@ -47,7 +47,7 @@ In the right upper corner you can select a Bell. Press it and you get a popup sc
 
 <img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/4b686b3f-dffc-406e-9820-4fbabb4f6959" hspace="30">
 
-If you prefer to see more technical details. Go2 the [Console logging](https://github.com/kamilsss655/ESPRI/wiki/40-%E2%80%90--How2-program-ESP#how2-connect-logging)
+* If you prefer to see more technical details. Go2 the [Console logging](https://github.com/kamilsss655/ESPRI/wiki/40-%E2%80%90--How2-program-ESP#how2-connect-logging)
 
 
 
