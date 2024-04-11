@@ -22,6 +22,8 @@ If you have an
 # ToDo
 
 * _A lot, as this is only the start of the project._
+* But first ....
+* _Wait for the proto boards to arrive_
 
 <br>
 
