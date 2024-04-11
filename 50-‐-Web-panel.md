@@ -30,10 +30,10 @@ The software `Menu` now consists of
 
 <img width="200" src="https://github.com/kamilsss655/ESPRI/assets/148579604/50ca18d0-c8fb-42eb-b6cd-4c8a5494eb5a" hspace="40">
 
-* Home
-	* Explaining goal of this project
-
-* Beacon
+> * Home
+> 	* Explaining goal of this project
+> 
+> * Beacon
 	* Setup: off / morse code / afsk
         * Morse: Text, Delay, Baud(Speed), Tone
         * AFSK : Text, Delay, Baud, Zero Tone frequency, One Tone frequency
