@@ -5,7 +5,7 @@
 
 # Welcome 
 
-**to `Kamil's manual for ESPRI-project.**
+**to `Erik's and Kamil's manual for ESPRI-project.**
 
 <br>
 
