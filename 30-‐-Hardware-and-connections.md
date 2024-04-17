@@ -74,8 +74,13 @@ A Version 1.0 PCB is designed for the ESP32
 
 ## Board layout
 
-<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b095f8d2-0daf-4a09-a07c-44160fff6793" hspace="40">
+> [!NOTE] 
+> See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
+> See RED marked corrections
+
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/38387c5c-c8d2-4965-b610-4c9301ffc1c5" hspace="40">
 <img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
+
 
 * The ESPRI-board can be connected on top of the ESP-board
 
@@ -95,10 +100,11 @@ Here is the PCB gerber file
 
 Here are economy BOM and PCM files
 * BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
-* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
+* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/15015889/rotated-Fixed-C1-C6-J1EXT-cpl.csv)
 
 > [!NOTE]
 > See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
+> * Warning: this is the old BAD positioned CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
 >
 > * Above CPL-file is NOT correct, but can be used it you unselected `C1,C4,C6,C7` and place them manually correct (see below)
 > * As soon as .cpl-file is correct, this 'note' will be removed
