@@ -34,7 +34,7 @@ If you have an
 </a>
 
 
-[espri_v0.5.7.bin-config.toml.txt](https://github.com/kamilsss655/ESPRI/files/15008379/espri_v0.5.7.bin-config.toml.txt)
+[espri_v0.5.7.bin-config.toml](https://github.com/kamilsss655/ESPRI/files/15008379/espri_v0.5.7.bin-config.toml.txt)
 
 <br>
 
