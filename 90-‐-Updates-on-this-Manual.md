@@ -29,10 +29,9 @@ If you have an
 
 ## TEST
 
-<a href="https://espressif.github.io/esp-launchpad/?flashConfigURL=https://github.com/kamilsss655/ESPRI/files/15008379/espri_v0.5.7.bin-config.toml">
+<a href="https://espressif.github.io/esp-launchpad/?flashConfigURL=https://github.com/kamilsss655/ESPRI/files/15008379/espri_v0.5.7.bin-config.toml.txt">
     <img alt="Try it with ESP Launchpad" src="https://espressif.github.io/esp-launchpad/assets/try_with_launchpad.png" width="250" height="70">
 </a>
-
 
 [espri_v0.5.7.bin-config.toml](https://github.com/kamilsss655/ESPRI/files/15008379/espri_v0.5.7.bin-config.toml.txt)
 
