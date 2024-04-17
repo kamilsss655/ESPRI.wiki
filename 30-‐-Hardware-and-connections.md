@@ -95,10 +95,13 @@ Here is the PCB gerber file
 
 Here are economy BOM and PCM files
 * BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
-* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv)
+* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
 
-> [!CAUTION] see [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated"
+> [!NOTE]
+> See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
 >
+> * Above CPL-file is NOT correct, but can be used it you unselected `C1,C4,C6,C7` and place them manually correct (see below)
+> * As soon as .cpl-file is correct, this 'note' will be removed
 
 > [!TIP]
 > * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7` and the `J1` ext power pin header socket. If you do that the cost of 5 assembled boards is about $16
@@ -111,7 +114,7 @@ Here are economy BOM and PCM files
 * Select Silkscreen/Soldermask color to your liking (Select black soldermask to match ESP lolin board :) 
 * Check "PCB Assembly"
 * PCBA Type "Economic"
-* Assembly Side "Top Side"
+* Assembly Side "Bottum Side" !
 * Tooling Holes "Added by Customer"
 * Press Confirm
 * Click "Add BOM File" and upload BOM.csv
