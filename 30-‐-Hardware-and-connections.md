@@ -100,7 +100,7 @@ Here is the PCB gerber file
 
 Here are economy BOM and PCM files
 * BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
-* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/15015889/rotated-Fixed-C1-C6-J1EXT-cpl.csv) (this is fixed file. See Note)
+* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/15015889/rotated-Fixed-C1-C6-J1EXT-cpl.csv) (_this is fixed file_. See Note)
 
 > [!NOTE]
 > See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
