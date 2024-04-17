@@ -111,11 +111,11 @@ Here are economy BOM and PCM files
 * Go to [jlcpcb.com](https://cart.jlcpcb.com/quote) and upload the GERBERS.zip package 
 * Select PCB Thickness 1.2mm (that is what I recommend with the TRS connectors I used)
 * You may want to select LeadFree HASL
-* Select Silkscreen/Soldermask color to your liking (Select black soldermask to match ESP lolin board :) 
+* Select PCB Color to your liking (Select Black to match ESP Lolin board :) 
 * Check "PCB Assembly"
 * PCBA Type "Economic"
 * Assembly Side "Bottum Side" !
-* Tooling Holes "Added by Customer"
+* Tooling Holes "Added by JLCPCB"
 * Press Confirm
 * Click "Add BOM File" and upload BOM.csv
 * Click "Add CPL File" and upload CPL.csv
