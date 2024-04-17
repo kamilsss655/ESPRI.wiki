@@ -37,4 +37,4 @@ If you have an
 
 Empty ...... that means I am DONE !
 
-<img align="left" width="270" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181">
+<img align="left" width="260" src="https://github.com/kamilsss655/ESPRI/assets/148579604/b85ed9f4-7f78-4bc6-9f9f-8b46c85d4181">
