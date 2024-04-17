@@ -27,16 +27,6 @@ If you have an
 
 <br>
 
-## TEST
-
-<a href="https://espressif.github.io/esp-launchpad/?flashConfigURL=https://github.com/kamilsss655/ESPRI/files/15009520/espri_v0.5.7.bin-config.toml.txt">
-    <img alt="Try it with ESP Launchpad" src="https://espressif.github.io/esp-launchpad/assets/try_with_launchpad.png" width="250" height="70">
-</a>
-
-[espri_v0.5.7.bin-config.toml.txt](https://github.com/kamilsss655/ESPRI/files/15009520/espri_v0.5.7.bin-config.toml.txt)
-
-<br>
-
 **************************************************
 
 * New text can be placed here below in draft as _proposal _and for _testing layout_
