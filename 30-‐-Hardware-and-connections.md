@@ -114,20 +114,26 @@ Here are economy BOM and PCM files
 > * Of course you need to then manually solder the tantalum capacitors. I recommend "C 16V 100uF 107" has `107C` printed on top.
 > * Check orientation when soldering
 
-* Go to [jlcpcb.com](https://cart.jlcpcb.com/quote) and upload the GERBERS.zip package 
-* Select PCB Thickness 1.2mm (that is what I recommend with the TRS connectors I used)
-* You may want to select LeadFree HASL
-* Select PCB Color to your liking (Select Black to match ESP Lolin board :) 
-* Check "PCB Assembly"
-* PCBA Type "Economic"
-* Assembly Side "Bottum Side" !
-* Tooling Holes "Added by JLCPCB"
-* Press Confirm
-* Click "Add BOM File" and upload BOM.csv
-* Click "Add CPL File" and upload CPL.csv
-* Press Next
-* Look Through components, see if something is missing or problematic and press Next
-* Check everything looks roughly good (rotations are already baked-in and should be correct). Save to Cart
+* Go to [jlcpcb.com](https://cart.jlcpcb.com/quote) and `Add gerber file` **gerbers.zip**
+* Select PCB Thickness **1.2** mm (that is what I recommend with the TRS connectors I used)
+* Select _PCB Color_ to your liking (Select **Black** to match ESP Lolin board :) 
+* Scroll below and Check **PCB Assembly** (Shift it to the right)
+* PCBA Type "**Economic**"
+* Assembly Side "**Bottum Side**"
+* Tooling Holes "**Added by JLCPCB**"
+* Check and Press Confirm
+* You can have a look at Top and Bottum (Remark: presentation error, TEXT seems to be morrired)
+* Press `Next`
+* Click `Add BOM File` and upload BOM.csv
+* Click `Add CPL File` and upload CPL.csv (_now the_ rotated-Fixed-C1-C6-J1EXT-cpl.csv)
+* Press `Process BOM & CPL`
+* Press `Continue` on _Error JP2 will not be assembled_
+* Look Through components, see if something is missing or problematic. **U1 will be left unselected**
+* Press `Next`
+* On "Project has unselected parts' press `Do not place`
+* Select **Bottum** view and check everything looks roughly good (rotations are already baked-in and should be correct). 
+* Press `Next`
+* Select and fill in some _**Product Description**_ and Press `Save to Cart`
 * This gives you 5 (or more) SMD assembled ESPRI-boards. The only thing left to do is soldering on the TRS connectors (see next chapters below)
 * The total bill is less than 20$ US for 5 pieces plus tax and shipping from China.
 
