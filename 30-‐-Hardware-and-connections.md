@@ -66,13 +66,13 @@ For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite".
 # ESPRI - PCB
 A Version 1.0 PCB is designed for the ESP32
 
-## Schematic
+## Schematic (V1)
 
 <img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fbd6a90c-3e06-44b3-ae95-91fa2fb17dbb" hspace="40">
 
 * Schematic in high resolution [ESPRI-schematic.pdf](https://github.com/kamilsss655/ESPRI/files/14936782/ESPRI-schematic.pdf)
 
-## Board layout
+## Board layout (V1)
 
 > [!NOTE] 
 > See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
@@ -94,20 +94,20 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 <br>
 
-# How2 order PCB
+# How2 order PCB (V1)
 Here is the PCB gerber file
 [gerbers.zip](https://github.com/kamilsss655/ESPRI/files/14937206/gerbers.zip)
 
 Here are economy BOM and PCM files
 * BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
-* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/15015889/rotated-Fixed-C1-C6-J1EXT-cpl.csv)
+* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/15015889/rotated-Fixed-C1-C6-J1EXT-cpl.csv) (this is fixed file. See Note)
 
 > [!NOTE]
 > See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
 > * Warning: this is the old BAD positioned CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
 >
 > * Above CPL-file is NOT correct, but can be used it you unselected `C1,C4,C6,C7` and place them manually correct (see below)
-> * As soon as .cpl-file is correct, this 'note' will be removed
+
 
 > [!TIP]
 > * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7` and the `J1` ext power pin header socket. If you do that the cost of 5 assembled boards is about $16
