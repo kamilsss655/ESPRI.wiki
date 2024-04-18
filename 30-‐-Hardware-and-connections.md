@@ -114,7 +114,7 @@ Here are economy BOM and CPL files
 
 
 > [!TIP]
-> * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7`. If you do that the cost of 5 assembled boards is about $16
+> * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7`. If you do that the cost of 5 assembled boards is about $17
 > * Of course you need to then manually solder the tantalum capacitors. I recommend "C 16V 100uF 107" has `107C` printed on top.
 > * Check orientation when soldering
 
