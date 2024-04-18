@@ -70,7 +70,7 @@ A Version 1.0 PCB is designed for the ESP32
 
 <img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fbd6a90c-3e06-44b3-ae95-91fa2fb17dbb" hspace="40">
 
-* Schematic in high resolution [ESPRI-schematic.pdf](https://github.com/kamilsss655/ESPRI/files/14936782/ESPRI-schematic.pdf)
+* Schematic in high resolution [ESPRI-schematic.pdf]https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/schematic.pdf)
 
 ## Board layout (V1)
 
@@ -95,12 +95,16 @@ A closer look at the ESPRI-pcb schematic and the Settings
 <br>
 
 # How2 order PCB (V1)
-Here is the PCB gerber file
-[gerbers.zip](https://github.com/kamilsss655/ESPRI/files/14937206/gerbers.zip)
 
-Here are economy BOM and PCM files
-* BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/files/14937099/bom.csv)
-* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/15015889/rotated-Fixed-C1-C6-J1EXT-cpl.csv) (_this is fixed file_. See Note)
+Here is the PCB gerber file
+[gerbers.zip](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/gerbers.zip)
+
+Here are economy BOM and CPL files
+* BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/bom.csv)
+* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/cpl.csv) 
+> [!NOTE]
+> * [Issue #23] is fixed in the files.
+> * ESP32_lolin (U1) and Ext-power-connector (J1) are not included in the files
 
 > [!NOTE]
 > See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
@@ -110,7 +114,7 @@ Here are economy BOM and PCM files
 
 
 > [!TIP]
-> * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7` and the `J1` ext power pin header socket. If you do that the cost of 5 assembled boards is about $16
+> * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7`. If you do that the cost of 5 assembled boards is about $16
 > * Of course you need to then manually solder the tantalum capacitors. I recommend "C 16V 100uF 107" has `107C` printed on top.
 > * Check orientation when soldering
 
@@ -123,23 +127,24 @@ Here are economy BOM and PCM files
 * Assembly Side "**Bottum Side**"
 * Tooling Holes "**Added by JLCPCB**"
 * Check and Press Confirm
-* You can have a look at Top and Bottum (Remark: presentation error, TEXT seems to be morrired)
+* You can have a look at Top and Bottum (Remark: presentation error, TEXT of Bottum seems to be _morrired_)
 * Press `Next`
 * Click `Add BOM File` and upload BOM.csv
-* Click `Add CPL File` and upload CPL.csv (_now the_ rotated-Fixed-C1-C6-J1EXT-cpl.csv)
+* Click `Add CPL File` and upload CPL.csv 
 * Press `Process BOM & CPL`
-* Press `Continue` on _Error JP2 will not be assembled_
-* Look Through components, see if something is missing or problematic. **U1 will be left unselected**
+* Press `Continue` 
+* Look Through components, see if something is missing or problematic. 
 * Press `Next`
-* On "Project has unselected parts' press `Do not place`
 * Select **Bottum** view and check everything looks roughly good (rotations are already baked-in and should be correct). 
 * Press `Next`
 * Select and fill in some _**Product Description**_ and Press `Save to Cart`
 * This gives you 5 (or more) SMD assembled ESPRI-boards. The only thing left to do is soldering on the TRS connectors (see next chapters below)
-* The total bill is less than 20$ US for 5 pieces plus tax and shipping from China.
+* The total bill is less than US$ 25 for 5 pieces plus tax and shipping from China.
+* Press `Secure Checkout` and select shipping and payment method
 
 > [!TIP]
-> Before paying look at `Shipping Method` for the desired method: _Global Standard Direct Line_ is the cheapest
+> * Before paying look at `Shipping Method` for the desired method: _Global Standard Direct Line_ is the **cheapest**
+> * Before ordering. Check for [COUPONS](https://jlcpcb.com/coupon-center?from=end)
 
 <br>
 
