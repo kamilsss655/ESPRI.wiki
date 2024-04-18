@@ -72,18 +72,6 @@ A Version 1.0 PCB is designed for the ESP32
 
 * Schematic in high resolution [ESPRI-schematic.pdf]https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/schematic.pdf)
 
-## Board layout (V1)
-
-> [!NOTE] 
-> See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
-> See RED marked corrections
-
-<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/38387c5c-c8d2-4965-b610-4c9301ffc1c5" hspace="40">
-<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
-
-
-* The ESPRI-board can be connected on top of the ESP-board
-
 <br>
 
 # Connections to radio
@@ -91,6 +79,30 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/febb0505-8f5d-4862-aecf-0407bc8f45a1" hspace="40">
 <img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/e888805b-fe9b-45df-8e4c-0435333004af" hspace="40">
+
+<br>
+
+## Board layout (V1)
+
+> [!NOTE] 
+> See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
+> * Warning: this is the old BAD positioned CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
+> * Above CPL-file is NOT correct, but can be used if you unselected `C1,C4,C6,C7` and place them manually correct (see below)
+> * For new orders _just use corrected files below_
+
+> See RED marked corrections
+
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/38387c5c-c8d2-4965-b610-4c9301ffc1c5" hspace="40">
+<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
+
+* The ESPRI-board can be connected on top of the ESP-board
+
+<br>
+
+* Below the corrected PCB in colour **BLACK** just like ESP ;-)
+
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fb322c03-9de1-4b8e-b8ec-05b54de941df" hspace="40">
+<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
 
 <br>
 
@@ -103,15 +115,8 @@ Here are economy BOM and CPL files
 * BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/bom.csv)
 * CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/cpl.csv) 
 > [!NOTE]
-> * [Issue #23] is fixed in the files.
+> * [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) is fixed in the files.
 > * ESP32_lolin (U1) and Ext-power-connector (J1) are not included in the files
-
-> [!NOTE]
-> See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
-> * Warning: this is the old BAD positioned CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
->
-> * Above CPL-file is NOT correct, but can be used it you unselected `C1,C4,C6,C7` and place them manually correct (see below)
-
 
 > [!TIP]
 > * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7`. If you do that the cost of 5 assembled boards is about $17
