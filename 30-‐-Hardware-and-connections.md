@@ -117,6 +117,7 @@ Here are economy BOM and PCM files
 * Go to [jlcpcb.com](https://cart.jlcpcb.com/quote) and `Add gerber file` **gerbers.zip**
 * Select PCB Thickness **1.2** mm (that is what I recommend with the TRS connectors I used)
 * Select _PCB Color_ to your liking (Select **Black** to match ESP Lolin board :) 
+* Select _Remove Order Number_ to **Specify a location**
 * Scroll below and Check **PCB Assembly** (Shift it to the right)
 * PCBA Type "**Economic**"
 * Assembly Side "**Bottum Side**"
