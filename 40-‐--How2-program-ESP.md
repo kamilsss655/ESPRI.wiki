@@ -48,7 +48,7 @@ For programming an ESP we have this very nice utility [`🗲ESP-launchpad🗲`](
 <img width="500" src="https://github.com/kamilsss655/ESPRI/assets/148579604/f66c2a8f-d364-4f7e-81b2-31615229baed" hspace="40" >
 
 * Watch the screen until flashing is ready
-  * `Reset Device` is now selectable, so lets press that
+  * `Reset Device` is now selectable, so lets press that and `Confirm`
   * ESPRI will now boot up. You can see that in the console logging
 
 <br>
