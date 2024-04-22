@@ -7,6 +7,14 @@
 
 <br>
 
+# Connect via Wifi
+
+Once flashed:
+
+Connect to WIFI access point `NOKIA-3K9N4H1` with password `mypassword`
+Go to `http://192.168.4.1`
+
+
 # The project is in 1st development phase
 * Every release has some Release Notes. See ESPRI firmware releases [here](https://github.com/kamilsss655/ESPRI/releases)
 * ESPRI Framework as a basis for development now at version 5.x
