@@ -17,7 +17,7 @@ Full information about the ESP in [this document](https://www.espressif.com/site
 
 For ESPRI-project we use the development baord "ESP32 WeMos LOLIN32 Lite". 
 
-<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/f908eaae-dfe4-4c52-8993-e4f60f9390d8" hspace="40">
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/f908eaae-dfe4-4c52-8993-e4f60f9390d8" hspace="30">
 
 * Processors:
   * CPU: Xtensa dual-core (or single-core) 32-bit LX6 microprocessor, operating at 160 or 240 MHz and performing at up to 600 [DMIPS](https://en.wikipedia.org/wiki/Dhrystone)
@@ -68,7 +68,7 @@ A Version 1.0 PCB is designed for the ESP32
 
 ## Schematic (V1)
 
-<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fbd6a90c-3e06-44b3-ae95-91fa2fb17dbb" hspace="40">
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fbd6a90c-3e06-44b3-ae95-91fa2fb17dbb" hspace="30">
 
 * Schematic in high resolution [ESPRI-schematic.pdf](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/schematic.pdf)
 * LED on ESPRi is on pin 19. LED on ESP-Lolin is pin 22
@@ -78,8 +78,8 @@ A Version 1.0 PCB is designed for the ESP32
 # Connections to radio
 A closer look at the ESPRI-pcb schematic and the Settings
 
-<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/febb0505-8f5d-4862-aecf-0407bc8f45a1" hspace="40">
-<img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/e888805b-fe9b-45df-8e4c-0435333004af" hspace="40">
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/febb0505-8f5d-4862-aecf-0407bc8f45a1" hspace="30">
+<img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/e888805b-fe9b-45df-8e4c-0435333004af" hspace="30">
 
 <br>
 
@@ -93,8 +93,8 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 > See RED marked corrections
 
-<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/38387c5c-c8d2-4965-b610-4c9301ffc1c5" hspace="40">
-<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/38387c5c-c8d2-4965-b610-4c9301ffc1c5" hspace="30">
+<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="30">
 
 * The ESPRI-board can be connected on top of the ESP-board
 
@@ -102,8 +102,18 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 * Below the corrected PCB in colour **BLACK** just like ESP ;-)
 
-<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fb322c03-9de1-4b8e-b8ec-05b54de941df" hspace="40">
-<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="40">
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fb322c03-9de1-4b8e-b8ec-05b54de941df" hspace="30">
+<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="30">
+
+<br>
+
+<br> 
+
+* ESPRi V1 assembled
+
+<img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/aec56ea4-c88a-44e5-a57e-4ecab0d6f913" hspace="30">
+
+* ESPRi-pcb in front and ESP32-Lolin behind
 
 <br>
 
@@ -159,7 +169,7 @@ This is a handy tool to solder the 2.5 and 3.55 mm plugs on the ESPRI board
 
 Design is from the AIOC-project and that is why the ESPRI PCB has the same PCB dimension
 
-<img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c945666c-67d9-4640-929c-0bd789ee41ab" hspace="40">
+<img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/c945666c-67d9-4640-929c-0bd789ee41ab" hspace="30">
 
 <br>
 
@@ -177,7 +187,7 @@ See the [How2 assemble at AIOC](https://github.com/skuep/AIOC#how-to-assemble) f
 ## Print it yourself or order online
 * Download the 3D-print-file `k1-aioc-solder-guide.stl` [here](https://github.com/skuep/AIOC/blob/master/3d/k1-aioc-solder-guide.stl)
 
-* At top right you see the button <img width="200" src="https://github.com/kamilsss655/ESPRI/assets/148579604/75a39226-1768-4e2c-8d54-036bdc81f454" hspace="40">
+* At top right you see the button <img width="200" src="https://github.com/kamilsss655/ESPRI/assets/148579604/75a39226-1768-4e2c-8d54-036bdc81f454" hspace="30">
 
 * Go2 https://jlc3dp.com/3d-printing-quote and select the file k1-aioc-solder-guide.stl
 
