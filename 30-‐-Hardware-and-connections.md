@@ -181,9 +181,7 @@ See the [How2 assemble at AIOC](https://github.com/skuep/AIOC#how-to-assemble) f
 > To be able to use the soldering guide
 > 
 > * Remove the 2 lugs from the tool. Intended to align the AIOC PCB
-> * Do not solder/ place C7 yet
-
-
+> * Do not solder/ place C7 yet. In photo below all 100uF will be soldered after soldering the connectors
 
 <img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/12306cd6-6585-48f0-b112-ca273163df27" hspace="30">
 
