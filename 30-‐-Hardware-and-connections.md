@@ -166,6 +166,12 @@ Design is from the AIOC-project and that is why the ESPRI PCB has the same PCB d
 # How to solder the connectors
 See the [How2 assemble at AIOC](https://github.com/skuep/AIOC#how-to-assemble) for solderings tip of the connectors
 
+> [!TIP]
+> To be able to use the soldering guide
+> 
+> * Remove the 2 lugs from te tool. Intended to align the AIOC PCB
+> * Do not solder/ place C7 yet
+
 <br>
 
 ## Print it yourself or order online
