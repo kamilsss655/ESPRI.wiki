@@ -89,6 +89,7 @@ A closer look at the ESPRI-pcb schematic and the Settings
 > See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
 > * Warning: this is the old BAD positioned CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
 > * Above CPL-file is NOT correct, but can be used if you unselected `C1,C4,C6,C7` and place them manually correct (see below)
+> * If you are going to use the [solderguide for the connectors](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections#solder-guide), do _**not place C7 yet**_
 > * For new orders _just use corrected files below_
 
 > See RED marked corrections
