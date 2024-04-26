@@ -142,7 +142,7 @@ Here are economy BOM and CPL files
 > [!NOTE]
 > * [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) is fixed in the files.
 > * ESP32_lolin (U1) and Ext-power-connector (J1) are not included in the files
->   * Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) and explaination above
+> * Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) and explaination above
 
 > [!TIP]
 > * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6,C7`. If you do that the cost of 5 assembled boards is about $17
