@@ -111,11 +111,13 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 <br>
 
-* Value of C7 should be 100nF (made by 2x 220nF)
-  * Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) Ideally the C7 capacitor should have 100nF.
+### Value of C7 should be 100nF (made by 2x 220nF)
+* Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) Ideally the C7 capacitor should have 100nF.
   * To fix this you can replace C7 capacitor with **2x220nF** capacitors of 1205 size connected in series. Of course there are multiple ways to approach this (as 110 nF). However this is what I have personally done on my boards.
   * You can also replace C7 in CPL and BOM files into C145085 ? It is **1uF capacitor** with _same footprint_, so that would fit directly and make more sense I think.
-  * Modification are **not yet present in our BOM-files**. So you have to do it manually.
+
+> [!NOTE] 
+> * Modification are **not yet present in our BOM-files**. So you have to do it manually.
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/cd8dd586-1a26-416d-b945-060c8c960477" hspace="30">
 
