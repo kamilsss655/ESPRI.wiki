@@ -117,7 +117,7 @@ A closer look at the ESPRI-pcb schematic and the Settings
   * You can also replace C7 in CPL and BOM files into C145085 ? It is **1uF capacitor** with _same footprint_, so that would fit directly and make more sense I think.
 
 > [!NOTE] 
-> * Modification are **not yet present in our BOM-files**. So you have to do it manually.
+> * Modification is **not yet present in our BOM-files**. So you have to do it manually.
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/cd8dd586-1a26-416d-b945-060c8c960477" hspace="30">
 
