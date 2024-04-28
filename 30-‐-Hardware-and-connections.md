@@ -182,7 +182,7 @@ Here are economy BOM and CPL files
 <br>
 
 # Solder guide
-This is a handy tool to solder the 2.5 and 3.55 mm plugs on the ESPRI board
+This is a handy tool to solder the 2.5 and 3.5 mm plugs on the ESPRI board
 
 Design is from the AIOC-project and that is why the ESPRI PCB has the same PCB dimension
 
