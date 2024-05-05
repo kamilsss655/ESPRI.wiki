@@ -68,11 +68,11 @@ A Version 1.0 PCB is designed for the ESP32
 
 ## Schematic (V1)
 
-<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/fbd6a90c-3e06-44b3-ae95-91fa2fb17dbb" hspace="30">
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/a88f9a34-9d55-475f-820c-8c7466373bcb" hspace="30">
 
 * Schematic in high resolution [ESPRI-schematic.pdf](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/schematic.pdf)
 * LED on ESPRi is on pin 19. LED on ESP-Lolin is pin 22
-* Value of C7 should be 100nF (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29))
+* Value of C7 is changed to 100nF (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29))
 
 <br>
 
