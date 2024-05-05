@@ -68,7 +68,7 @@ A Version 1.0 PCB is designed for the ESP32
 
 ## Schematic (V1)
 
-<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/8fe69d9c-0a41-412e-b8e8-d6cd419cbd53" hspace="30">
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/2eeb689f-adb9-41bd-98e2-97b85c0a379b" hspace="30">
 
 * Schematic in high resolution [ESPRI-schematic.pdf](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/schematic.pdf)
 * LED on ESPRi is on pin 19. LED on ESP-Lolin is pin 22
@@ -114,12 +114,15 @@ A closer look at the ESPRI-pcb schematic and the Settings
 ### Value of C7 should be 100nF (made by 2x 220nF)
 * Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) Ideally the C7 capacitor should have 100nF.
   * To fix this you can replace C7 capacitor with **2x220nF** capacitors of 1205 size connected in series. Of course there are multiple ways to approach this (as 110 nF). However this is what I have personally done on my boards.
+  * Or use an old-fashioned capacitor and bend the wires to size
   * You can also replace C7 in CPL and BOM files into C145085 ? It is **1uF capacitor** with _same footprint_, so that would fit directly and make more sense I think.
 
 > [!NOTE] 
 > * Modification is **not yet present in our BOM-files**. So you have to do it manually.
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/cd8dd586-1a26-416d-b945-060c8c960477" hspace="30">
+
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/f55a47b7-76f3-488c-ac36-176de94e9e84" hspace="30">
 
 <br>
 
