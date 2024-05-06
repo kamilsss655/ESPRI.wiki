@@ -93,7 +93,6 @@ See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of
 
 **TIP:** If you are going to use the [solder guide for the connectors](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections#solder-guide), do _**not place C7 yet**_
 
-
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/38387c5c-c8d2-4965-b610-4c9301ffc1c5" hspace="30">
 <img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="30">
 
@@ -124,7 +123,7 @@ See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of
 
 <br> 
 
-* ESPRi V1 assembled
+### ESPRi V1 assembled
 
 <img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/aec56ea4-c88a-44e5-a57e-4ecab0d6f913" hspace="30">
 
