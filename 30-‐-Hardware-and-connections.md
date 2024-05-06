@@ -86,14 +86,13 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 ## Board layout (V1)
 
-> [!NOTE] 
-> See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
-> * Warning: this is the old BAD positioned CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/files/14937101/cpl.csv) 
-> * Above CPL-file is NOT correct, but can be used if you unselected `C1,C4,C6,C7` and place them manually correct (see below)
-> * If you are going to use the [solderguide for the connectors](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections#solder-guide), do _**not place C7 yet**_
-> * For new orders _just use corrected files below_
+### Rotate Orientation C1,C4,C6,C7
+See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
+> * See RED marked corrections (in picture below)
+> * For new orders _just use the corrected files below_
 
-> See RED marked corrections
+**TIP:** If you are going to use the [solder guide for the connectors](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections#solder-guide), do _**not place C7 yet**_
+
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/38387c5c-c8d2-4965-b610-4c9301ffc1c5" hspace="30">
 <img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="30">
@@ -111,14 +110,11 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 <br>
 
-### Value of C7 should be 100nF (made by 2x 220nF)
-* Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) Ideally the C7 capacitor should have 100nF.
-  * To fix this you can replace C7 capacitor with **2x220nF** capacitors of 1205 size connected in series. Of course there are multiple ways to approach this (as 110 nF). However this is what I have personally done on my boards.
+### Value of C7 should be 100nF
+* Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) _C7 capacity is too big_
+  * To fix this you can replace C7 capacitor with **2 x 220nF** capacitors of 1205 size connected in series. Of course there are multiple ways to approach this (as 110 nF). However this is what I have personally done on my boards.
   * Or use an old-fashioned capacitor and bend the wires to size (see the second picture the Blue 104 capacitor)
   * In the CPL and BOM files (below) C7 is replaced into C145085 ? It is **1uF capacitor** with _same footprint_, so that would fit directly and make more sense I think.
-
-> [!NOTE] 
-> * Modification is **not yet present in our BOM-files**. So you have to do it manually.
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/cd8dd586-1a26-416d-b945-060c8c960477" hspace="30">
 
