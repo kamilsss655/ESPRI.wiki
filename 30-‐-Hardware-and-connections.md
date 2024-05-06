@@ -127,7 +127,9 @@ See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of
 
 <img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/aec56ea4-c88a-44e5-a57e-4ecab0d6f913" hspace="30">
 
-* ESPRi-pcb in front and ESP32-Lolin behind
+* ESPRi-pcb in front and ESP32-Lolin behind 
+
+> **Note**: in this dated photo, C7 is wrong value of 100uF
 
 <br>
 
@@ -143,7 +145,7 @@ Here are economy BOM and CPL files
 > * [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) is fixed in the files.
 > * ESP32_lolin (U1) and Ext-power-connector (J1) are not included in the files
 > * Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) and explaination above
-?  * In the CPL and BOM files C7 is replaced into C145085 ? It is **1uF capacitor** with _same footprint_, so that would fit directly
+> * In the CPL and BOM files C7 is replaced into C145085 ? It is **1uF capacitor** with _same footprint_, so that would fit directly
 
 > [!TIP]
 > * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6`. If you do that the cost of 5 assembled boards is about $17
