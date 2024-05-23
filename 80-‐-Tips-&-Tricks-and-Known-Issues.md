@@ -13,7 +13,7 @@
 
 This is NOT a BUG, but works a designed. 
 
-When ESP is connected in you home network, it receives a new IP-address from your router/modem.
+When ESP is connected in your home network, it receives a new IP-address from your router/modem.
 
 To find out this IP-address look at the logging... via `Console` that is available in  [`🗲ESP-launchpad🗲`](https://espressif.github.io/esp-launchpad/). 
 
