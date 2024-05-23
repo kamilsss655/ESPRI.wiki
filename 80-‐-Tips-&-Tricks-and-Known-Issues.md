@@ -32,7 +32,7 @@ p.s.
 - You can always reprogram the ESP, and try again
 - Double check always Home SSID and Password
 
-<img width="400" src="https://github.com/kamilsss655/ESPRI/assets/148579604/15a2d6d8-b1bd-4b83-982f-79fe136fc7b1" hspace="40" >
+<img width="450" src="https://github.com/kamilsss655/ESPRI/assets/148579604/15a2d6d8-b1bd-4b83-982f-79fe136fc7b1" hspace="40" >
 
 # Known Issues
 
