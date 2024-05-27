@@ -24,8 +24,14 @@ If you have an
 # ToDo
 
 * _A lot, as this is only the start of the project._
-* But first ....
-* _Wait for the ESPRI proto boards to arrive_
+
+* `ESPRI board V2.2 gerbers` is open-source hardware
+
+> [url of post on patreon](https://www.patreon.com/posts/104968280)
+> I decided to open-source the ESPRI board V2.2.
+> Schematics, gerbers, BOM, and CPL files are available here: https://github.com/kamilsss655/ESPRI/tree/main/hardware/v2
+> With this the boards can be ordered fully assembled from [jlcpcb.com](https://jlcpcb.com/)
+> The only additional part that user would be required to hand solder would be the uSD card socket, which is the most popular kind and can be easily found on Aliexpress (i.e https://www.aliexpress.com/item/4000245301063.html)
 
 <br>
 
