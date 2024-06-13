@@ -64,7 +64,7 @@ For ESPRI-project we use the development board "ESP32 WeMos LOLIN32 Lite".
 <br>
 
 # ESPRI - PCB
-A _**new Version 2.2 PCB**_ is designed for the ESP32 [see here](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections/_edit#v2-board)
+A _**new Version 2.2 PCB**_ is designed for the ESP32 [see here](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections#v2-board)
 
 Text below is for original version V1
 
