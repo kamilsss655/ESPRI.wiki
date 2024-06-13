@@ -64,9 +64,17 @@ For ESPRI-project we use the development board "ESP32 WeMos LOLIN32 Lite".
 <br>
 
 # ESPRI - PCB
-A Version 1.0 PCB is designed for the ESP32
+A _**new Version 2.2 PCB**_ is designed for the ESP32 [see here](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections/_edit#v2-board)
 
-## Schematic (V1)
+Text below is for original version V1
+
+> **Note**: We are not sure if we are able to maintain V1-board within the firmware
+>
+> Any help to that issue would be welcome
+
+## V1 board
+
+### Schematic (V1)
 
 <img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/2eeb689f-adb9-41bd-98e2-97b85c0a379b" hspace="30">
 
@@ -76,7 +84,7 @@ A Version 1.0 PCB is designed for the ESP32
 
 <br>
 
-# Connections to radio
+### Connections (V1)
 A closer look at the ESPRI-pcb schematic and the Settings
 
 <img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/febb0505-8f5d-4862-aecf-0407bc8f45a1" hspace="30">
@@ -84,9 +92,9 @@ A closer look at the ESPRI-pcb schematic and the Settings
 
 <br>
 
-## Board layout (V1)
+### Board layout (V1)
 
-### Rotate Orientation C1,C4,C6,C7
+#### Rotate Orientation C1,C4,C6,C7
 See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of ALL 100uF Tantalum Chip Capacitors should be rotated_"
 > * See RED marked corrections (in picture below)
 > * For new orders _just use the corrected files below_
@@ -109,7 +117,7 @@ See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of
 
 <br>
 
-### Value of C7 should be 100nF
+#### Value of C7 should be 100nF
 * Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) _C7 capacity is too big_
   * To fix this you can replace C7 capacitor with **2 x 220nF** capacitors of 1205 size connected in series. Of course there are multiple ways to approach this (as 110 nF). However this is what I have personally done on my boards.
   * Or use an old-fashioned capacitor and bend the wires to size (see the second picture the Blue 104 capacitor)
@@ -123,7 +131,7 @@ See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of
 
 <br> 
 
-### ESPRi V1 assembled
+#### ESPRi V1 assembled
 
 <img width="600" src="https://github.com/kamilsss655/ESPRI/assets/148579604/aec56ea4-c88a-44e5-a57e-4ecab0d6f913" hspace="30">
 
@@ -133,24 +141,72 @@ See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of
 
 <br>
 
-# How2 order PCB (V1)
+# V2 board
 
-Here is the PCB gerber file
-[gerbers.zip](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/gerbers.zip)
+This moment development is at V2.2 board
 
-Here are economy BOM and CPL files
-* BOM (Bill of Materials) [bom.csv](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/bom.csv)
-* CPL (Component Placement List) [cpl.csv](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v1/cpl.csv) 
+## What's new 
+
+Some of the notable changes
+
+* uSD card support. 
+   * this will allow to store samples and recordings in the range of GBs instead of 2.5MB as it is now
+   * garbage collection (needed to make free space for new files) of the SPIFFS filesystem was quite slow (12-20seconds per recording) so this will likely get rid of that issue
+   * the uSD card power is controlled from ESP so the device will still remain battery friendly as the ESP can turn off power to the card during deep sleep
+
+* 2 touch buttons
+* 2 LEDs (green and red)
+* Vbat+ pin to solder battery wire in order to measure battery voltage of the ESP
+   * power for the voltage divider is controlled from the ESP, so this can be enabled only when needed and disabled during deep sleep keeping the deep sleep current low
+* added HPF for the audio output to improve audio quality when there is no sound
+* fixed early versions issue of audio input capacitor value being too high
+* tantalum capacitors are basic/proffered JLCPCB parts
+* overall signal integrity improvements in the form of better layout and grounding vias
+
+<br>
+
+### Schematic (V2)
+
+<img width="800" src="https://github.com/kamilsss655/ESPRI/assets/148579604/907a4ed7-a1b5-42b8-be56-74cf137041fe" hspace="30">
+
+* Schematic in high resolution [ESPRI-schematic.pdf](https://github.com/kamilsss655/ESPRI/blob/main/hardware/v2/schematic.pdf)
+
+<br>
+
+### Connections (V2)
+
+<img width="450" src="https://github.com/kamilsss655/ESPRI/assets/148579604/d3d22b2d-be29-404b-a19e-5fbfa431371d" hspace="30">
+<img width="250" src="https://github.com/kamilsss655/ESPRI/assets/148579604/eb8d44e3-d576-4490-ab3c-2c4913eac612" hspace="30">
+
+<br>
+
+### Board layout (V2)
+
+<img width="300" src="https://github.com/kamilsss655/ESPRI/assets/148579604/60f1ed2c-fe25-4152-8882-1b3d08885f79" hspace="30">
+<img width="220" src="https://github.com/kamilsss655/ESPRI/assets/148579604/61fd3e08-768c-404f-ac5d-4f5163af923a" hspace="30">
+
+* The ESPRI-board can be connected on top of the ESP-board
+
+<br>
+
+# How2 order PCB
+
+See [here](https://github.com/kamilsss655/ESPRI/tree/main/hardware) and download the correct files for **V1 or V2** board design
+
+You need the 
+* PCB-design as **gerber file** as PCB fabrication
+* **BOM** (Bill of Materials)
+* **CPL** (Component Placement List) 
+
 > [!NOTE]
+> **V1 board**
 > * [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) is fixed in the files.
 > * ESP32_lolin (U1) and Ext-power-connector (J1) are not included in the files
 > * Value of C7 should be **100nF** (and not 100uF. See [Issue #29](https://github.com/kamilsss655/ESPRI/issues/29)) and explaination above
 > * In the CPL and BOM files C7 is replaced into C145085 ? It is **1uF capacitor** with _same footprint_, so that would fit directly
 
 > [!TIP]
-> * You can save some mony and unselect assembly for 100uF tantalum capacitors `C1,C4,C6`. If you do that the cost of 5 assembled boards is about $17
-> * Of course you need to then manually solder the tantalum capacitors. I recommend "C 16V 100uF 107" has `107C` printed on top.
-> * Check orientation when soldering
+> **V1 board**
 > * If you are going to use the [solder guide for the connectors](https://github.com/kamilsss655/ESPRI/wiki/30-%E2%80%90-Hardware-and-connections#solder-guide), do _**not place C7 yet**_
 
 * Go to [jlcpcb.com](https://cart.jlcpcb.com/quote) and `Add gerber file` **gerbers.zip**
@@ -164,8 +220,8 @@ Here are economy BOM and CPL files
 * Check and Press Confirm
 * You can have a look at Top and Bottum (Remark: presentation error, TEXT of Bottum seems to be _morrired_)
 * Press `Next`
-* Click `Add BOM File` and upload BOM.csv
-* Click `Add CPL File` and upload CPL.csv 
+* Click `Add BOM File` and upload **BOM.csv**
+* Click `Add CPL File` and upload **CPL.csv** 
 * Press `Process BOM & CPL`
 * Press `Continue` 
 * Look Through components, see if something is missing or problematic. 
