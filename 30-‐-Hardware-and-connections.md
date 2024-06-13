@@ -141,11 +141,11 @@ See [Issue #23](https://github.com/kamilsss655/ESPRI/issues/23) "_Orientation of
 
 <br>
 
-# V2 board
+## V2 board
 
 This moment development is at V2.2 board
 
-## What's new 
+### What's new 
 
 Some of the notable changes
 
