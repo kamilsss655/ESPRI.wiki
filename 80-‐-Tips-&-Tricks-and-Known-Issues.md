@@ -34,7 +34,7 @@ p.s.
 
 <img width="450" src="https://github.com/kamilsss655/ESPRI/assets/148579604/15a2d6d8-b1bd-4b83-982f-79fe136fc7b1" hspace="40" >
 
-# ESPRI Case
+## ESPRI Case
 A case for the project is designed by [ascarons22](https://github.com/ascarons22).
 You can download it here [Archivos.zip](https://github.com/user-attachments/files/16651943/Archivos.zip)
 
