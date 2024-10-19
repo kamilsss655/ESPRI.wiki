@@ -34,6 +34,18 @@ p.s.
 
 <img width="450" src="https://github.com/kamilsss655/ESPRI/assets/148579604/15a2d6d8-b1bd-4b83-982f-79fe136fc7b1" hspace="40" >
 
+# ESPRI Case
+A case for the project is designed by [ascarons22](https://github.com/ascarons22).
+You can download ir here [Archivos.zip](https://github.com/user-attachments/files/16651943/Archivos.zip)
+
+<img width="400" src="https://github.com/user-attachments/assets/e159b42a-dc28-41e6-aea7-90acfa387ddb">
+
+<img width="400" src="https://github.com/user-attachments/assets/f356bb6c-6402-4246-ba18-9065ab9f31ed">
+
+<img width="400" src="https://github.com/user-attachments/assets/31100574-109e-45d3-b45a-37e1bf522501">
+
+
+
 # Known Issues
 
 * Not Yet 
