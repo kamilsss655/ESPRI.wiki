@@ -36,7 +36,7 @@ p.s.
 
 # ESPRI Case
 A case for the project is designed by [ascarons22](https://github.com/ascarons22).
-You can download ir here [Archivos.zip](https://github.com/user-attachments/files/16651943/Archivos.zip)
+You can download it here [Archivos.zip](https://github.com/user-attachments/files/16651943/Archivos.zip)
 
 <img width="400" src="https://github.com/user-attachments/assets/e159b42a-dc28-41e6-aea7-90acfa387ddb">
 
