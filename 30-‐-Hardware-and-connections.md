@@ -13,7 +13,7 @@ This **E**spressif **S**ystems **P**rocessor  (ESP32) has Dual-Core Wi-Fi Dual-M
 
 
 
-Full information about the ESP in [this document](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
+Full information about the ESP in [this document](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf).
 
 For ESPRI-project we use the development board "ESP32 WeMos LOLIN32 Lite". 
 
