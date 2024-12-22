@@ -15,22 +15,22 @@ _Feel free to read along_
 
 <br>
 
-ESP Radio Interface extends functionalities of HAM radios with addition of a small PCB board that contains ESP32 micro-controller
+ESP Radio Interface extends functionalities of HAM radios with addition of a small PCB board that contains ESP32 micro-controller.
 
-The purpose of this Wiki is an _Online manual_ for the project 
+The purpose of this Wiki is an _Online manual_ for the project. 
 
-* On the right you will see a _table of contents_ with a logical structure and sub-chapters
+* On the right you will see a _table of contents_ with a logical structure and sub-chapters.
 
 * The content _follows ESPRI-firmware changes_ and is therefore the Wiki is sometimes not completely up to date or complete.
-You can _check the status_ of the Wiki on this page [updates on the Manual](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual)
+You can _check the status_ of the Wiki on this page [updates on the Manual](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual).
 
-* The _ESPRI-firmware_ can be downloaded at [releases](https://github.com/kamilsss655/ESPRI/releases)
+* The _ESPRI-firmware_ can be downloaded at [releases](https://github.com/kamilsss655/ESPRI/releases).
 
-* For _more technical information_ go to [README.md](https://github.com/kamilsss655/ESPRI/blob/main/README.md)
+* For _more technical information_ go to [README.md](https://github.com/kamilsss655/ESPRI/blob/main/README.md).
 
-* This online manual is located at [github.com/kamilsss655/ESPRI/wiki](https://github.com/kamilsss655/ESPRI/wiki) 
+* This online manual is located at [github.com/kamilsss655/ESPRI/wiki](https://github.com/kamilsss655/ESPRI/wiki) .
 
-* If you have an idea or _improvement-proposal_ . . [here are instructions](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual#improvement-proposals)
+* If you have an idea or _improvement-proposal_ . . [here are instructions](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual#improvement-proposals).
 
 <br>
 
@@ -62,7 +62,7 @@ These are the ideas and insights from this development project and they are shar
 
 _** Thank you for the positive responses, ideas and participation **_
 
-Not all wishes are feasible or suitable for this project
+Not all wishes are feasible or suitable for this project.
 This also means that not everything is right the first time.
 And the sources, documentation, etc. have limitations.
 The radio also has limitations (that's why it costs so little), but with creativity you can create a lot of beautiful things.
