@@ -23,6 +23,7 @@ The purpose of this Wiki is an _Online manual_ for the project.
 
 * The content _follows ESPRI-firmware changes_ and is therefore the Wiki is sometimes not completely up to date or complete.
 You can _check the status_ of the Wiki on this page [updates on the Manual](https://github.com/kamilsss655/ESPRI/wiki/90-%E2%80%90-Updates-on-this-Manual).
+<img align="right" width="255" src="https://github.com/user-attachments/assets/30f4d83b-646f-49d8-aa3c-504a0836ddbd">
 
 * The _ESPRI-firmware_ can be downloaded at [releases](https://github.com/kamilsss655/ESPRI/releases).
 
