@@ -6,6 +6,7 @@
 From release v0.8.2 NUNU messenger can be interfaced
 * received messages show up in web UI notifications
 * sending messages can be done via API (no front-end atm): `curl -d '{"content":"test message"}' http://192.168.4.1/api/uvk5_message`
+<img align="right" width="255" src="https://github.com/user-attachments/assets/30f4d83b-646f-49d8-aa3c-504a0836ddbd">
 
 This requires UART on 115200 baud, what is standard for latest Early release version 21.4
 
